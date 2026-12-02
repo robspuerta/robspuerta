@@ -13,6 +13,31 @@ My product sense comes from users first: I find the real problem, cut to the sma
 `Product Sense` · `Product Strategy` · `0→1` · `Discovery` · `AI Prototyping` · `Vibe Coding` · `Experimentation` · `Agile`
  
 ---
+## 🧭 Selected work
+ 
+Each project shows the problem, the decision I made, and what happened.
+ 
+| | Project | Problem → decision | Outcome | Links |
+|---|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/robspuerta/robspuerta/main/assets/live-classes.png" width="110" alt="Scalable live-class format for an online kids' English platform"> | **Scalable live classes**<br>Open English Junior | Teacher cost grew with every new student. Borrowed ideas from gyms and airlines to design a class format for up to 30 students, validated it with real students, and took it from POC to MVP with C-level approval. | **4x students per teacher**<br>~$2M saved over 2 years | [Case study](#) |
+| <img src="https://raw.githubusercontent.com/robspuerta/robspuerta/main/assets/school-choice.png" width="110" alt="School Choice, a school-discovery platform for parents in Arizona"> | **School Choice**<br>Stride | Parents struggled to find the right school. Cut the MVP to one state (Arizona, 350 schools) and prototyped screens in Replit to get feedback before development. | **0→1 in 7 weeks**<br>Public-facing launch | [Case study](#) |
+| <img src="https://raw.githubusercontent.com/robspuerta/robspuerta/main/assets/lcc.png" width="110" alt="Learning Coach Community, a social platform for parents"> | **Learning Coach Community**<br>Stride | Remote-school parents felt isolated. Turned their feedback into interest-based connections, stability fixes and UX improvements, and took technical ownership after the vendor handover. | **Adoption 11% → 20%**<br>+19K parents | [Case study](#) |
+| <img src="https://raw.githubusercontent.com/robspuerta/robspuerta/main/assets/ai-simple.png" width="110" alt="AI Simple, a Spanish-language AI tool for making images, videos and songs"> | **AI Simple**<br>Solo side project | Spanish speakers gave up on AI tools before their first result. Built a one-screen Spanish creator alone, measured it with PostHog, pivoted twice from real behavior, and stopped when the next step wasn't worth it. | **Live in 5 days**<br>Time to WOW 3.5 → 2 min | [Live](https://aisimple.app/) · [Build log](https://www.linkedin.com/posts/robin-puerta_activity-7431680499158401026) |
+ 
+**Also:** NPS +7% at Open English by prioritizing the pain points of underserved customers · Banking self-service request flow that helped meet a 10-day legal SLA.
+ 
+---
+
+
+
+
+
+
+
+
+
+
+---
 
 <br />
 <h2 align="center">My favorite side projects 💻</h2>
