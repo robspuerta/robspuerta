@@ -13,8 +13,9 @@ My product sense comes from users first: I find the real problem, cut to the sma
 `Product Sense` · `Product Strategy` · `0→1` · `Discovery` · `AI Prototyping` · `Vibe Coding` · `Experimentation` · `Agile`
  
 ---
-## 🧭 Selected work
- 
+## 💻 My favorite side projects
+<h2 align="center">My favorite side projects 💻</h2>
+<br />
 Each project shows the problem, the decision I made, and what happened.
 
 | Project | Problem → decision | Outcome |
@@ -31,8 +32,8 @@ Each project shows the problem, the decision I made, and what happened.
 ---
 
 <br />
-<h2 align="center">My favorite side projects 💻</h2>
-<br />
+
+
 <p align="center">
 <!-- Foto thumbnail de repositorio 1-->
 <a href="https://github.com/robspuerta/Project6_CoFounder.AI/blob/main/README.md">
