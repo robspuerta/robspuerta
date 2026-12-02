@@ -29,17 +29,6 @@ Each project shows the problem, the decision I made, and what happened.
 **Also:** NPS +7% at Open English by prioritizing the pain points of underserved customers · Banking self-service request flow that helped meet a 10-day legal SLA.
 
 ---
-
-<br />
-
-
-<p align="center">
-<!-- Foto thumbnail de repositorio 1-->
-<a href="https://github.com/robspuerta/Project6_CoFounder.AI/blob/main/README.md">
-<img align="" width="360" src="https://github.com/robspuerta/robspuerta/blob/main/6%20CoFounderAI.png" />
-</a>
-
-
  
 <br />
 <h2 align="center">My publications 💻</h2>
