@@ -14,8 +14,8 @@ My product sense comes from users first: I find the real problem, cut to the sma
  
 ---
 <h2 align="center">My favorite side projects 💻</h2>
-<!-- <br />  -->  
 Each project shows the problem, the decision I made, and what happened.
+<br />  
 
 | Project | Problem → decision | Outcome |
 |---|---|---|
