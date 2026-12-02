@@ -28,7 +28,6 @@ Each project shows the problem, the decision I made, and what happened.
  
 **Also:** NPS +7% at Open English by prioritizing the pain points of underserved customers · Banking self-service request flow that helped meet a 10-day legal SLA.
  
-<br />
 <h2 align="center">My publications 💻</h2>
 <br />
 
