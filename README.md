@@ -1,12 +1,17 @@
 <a href="https://www.linkedin.com/in/robin-puerta/">
-<img align="" width="900" src="https://github.com/robspuerta/robspuerta/blob/main/Robin%20Puerta%20Banner%20pic.png" alt="Robin Puerta Business Process Analyst + Product Analyst"/>
+<img align="" width="900" src="https://github.com/robspuerta/robspuerta/blob/main/Robin%20Puerta%20Banner%20pic.png" alt="Robin Puerta AI Product Manager, AI Product Builder"/>
   </a>
   
-### Hi there 👋, I'm Robin Puerta
-Product Owner / Project Manager at an Edtech company, with experience in Fintech as well. Working remotely with teams in the US, AR, BR, MX, CH, SP, UK, and more.
-
-Thanks to my Computer Science and Industrial Engineering background, I excel in managing strategic projects. I analyze customer needs and business opportunities, align stakeholders to work toward common objectives and lead cross-functional teams in an Agile framework. Additionally, I oversee product backlogs, define MVP requirements, write user stories, and prioritize tasks for the Dev team to deliver valuable solutions.
-
+### Hi👋, I'm Robin Puerta
+**Product Manager who takes products from 0→1 at enterprise scale, and builds with AI to get there faster.**
+ 
+10+ years owning products end-to-end for US-based companies, leading cross-functional teams including Data, Research, UX, Engineering, and QA. I designed a live-class format that let each teacher support 4x more students (~$2M saved over 2 years), and launched a school-discovery platform from concept to MVP in 7 weeks. Background in Computer Science and Industrial Engineering.
+ 
+My product sense comes from users first: I find the real problem, cut to the smallest bet, and prototype with AI before engineering builds, because working screens get feedback faster than long PRDs.
+ 
+`Product Sense` · `Product Strategy` · `0→1` · `Discovery` · `AI Prototyping` · `Vibe Coding` · `Experimentation` · `Agile`
+ 
+---
 
 <br />
 <h2 align="center">My favorite side projects 💻</h2>
