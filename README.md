@@ -27,8 +27,6 @@ Each project shows the problem, the decision I made, and what happened.
 | **[AI Content Workforce](https://www.linkedin.com/feed/update/urn:li:activity:7287439549830483970/)** · solo side project<br><img src="https://raw.githubusercontent.com/robspuerta/robspuerta/main/8%20AI%20Agent%20workforce.png" width="220" alt="AI agent workforce that plans, writes and edits content"> | Creating content consistently took hours per piece. Designed a team of [5]<!-- TODO: verify --> AI agents, each with one job (research, writing, editing, publishing), orchestrated as one workflow. | **[4 h → 30 min]<!-- TODO: verify --> per post**<br>[3x]<!-- TODO: verify --> publishing frequency |
  
 **Also:** NPS +7% at Open English by prioritizing the pain points of underserved customers · Banking self-service request flow that helped meet a 10-day legal SLA.
-
----
  
 <br />
 <h2 align="center">My publications 💻</h2>
