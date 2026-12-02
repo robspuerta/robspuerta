@@ -25,6 +25,7 @@ Each project shows the problem, the decision I made, and what happened.
 | **[AI Simple](https://aisimple.app/)** · solo side project<br><img src="https://raw.githubusercontent.com/robspuerta/robspuerta/main/assets/ai-simple.png" width="220" alt="AI Simple, a Spanish-language AI tool for making images, videos and songs"> | Spanish speakers gave up on AI tools before their first result. Built a one-screen Spanish creator alone, measured it with PostHog, pivoted twice from real behavior, and stopped when the next step wasn't worth it. [Build log](https://www.linkedin.com/posts/robin-puerta_activity-7431680499158401026) | **Live in 5 days**<br>Time to WOW 3.5 → 2 min |
 
 **Also:** NPS +7% at Open English by prioritizing the pain points of underserved customers · Banking self-service request flow that helped meet a 10-day legal SLA.
+
 ---
 
 <br />
