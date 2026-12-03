@@ -12,8 +12,8 @@ My product sense comes from users first: I find the real problem, cut to the sma
  
 `Product Sense` · `Product Strategy` · `0→1` · `Discovery` · `AI Prototyping` · `Vibe Coding` · `Experimentation` · `Agile`
  
-<h2 align="center">My favorite side projects 💻</h2>
-Each project shows the problem, my decision, and the outcome.
+<h2 align="center">My biggest impacts - Enterprise level Products 💻</h2>
+Product sense at his core expression. Delivering value from concept to MVP launch to fast iteration. 
 <br />  
 <br />  
 
@@ -23,11 +23,7 @@ Each project shows the problem, my decision, and the outcome.
 | **[School Choice](#)** @Stride<br><img src="https://raw.githubusercontent.com/robspuerta/robspuerta/main/assets/school-choice.png" width="220" alt="School Choice, a school-discovery platform for parents in Arizona"> | Parents struggled to find the right school. Cut the MVP to one state (Arizona, 350 schools) and prototyped screens in Replit to get feedback before development. | **0→1 in 7 weeks**<br>Public-facing launch |
 | **[Learning Coach Community](#)** @Stride<br><img src="https://raw.githubusercontent.com/robspuerta/robspuerta/main/assets/lcc.png" width="220" alt="Learning Coach Community, a social platform for parents"> | Remote-school parents felt isolated. Turned their feedback into interest-based connections, stability fixes and UX improvements, and took technical ownership after the vendor handover. | **Adoption 11% → 20%**<br>+19K 
 | **[Customer research](#)** @OpenEnglish<br> | Prioritized the pain points of underserved customers, using input from Sales, Marketing, Back Office and Customer Service. | **NPS +7%** |
-| **[Self-service requests](#)**<br>@Banco Supervielle | Incomplete requests forced costly call-backs. Prioritized contact reasons by volume and impact, and moved the top ones to an online banking form with exactly the inputs the back office needed. | **10-day legal SLA met** |
-
-
- 
-**Also:** NPS +7% at Open English by prioritizing the pain points of underserved customers · Banking self-service request flow that helped meet a 10-day legal SLA.
+| **[Self-service requests](#)**<br>@Banco Supervielle | Incomplete requests forced costly call-backs. Prioritized contact reasons by volume and impact, and moved the top ones to an online banking form with exactly the inputs the back office needed. | **10-day legal SLA met. 150k+ saved anually** |
 
 <h2 align="center">My favorite side projects 💻</h2>
 Each project shows the problem, my decision, and the outcome.
@@ -39,10 +35,6 @@ Each project shows the problem, my decision, and the outcome.
 | **[AI Simple](https://aisimple.app/)** · solo side project<br><img src="https://raw.githubusercontent.com/robspuerta/robspuerta/main/assets/ai-simple.png" width="220" alt="AI Simple, a Spanish-language AI tool for making images, videos and songs"> | Spanish speakers gave up on AI tools before their first result. Built a one-screen Spanish creator alone, measured it with PostHog, pivoted twice from real behavior, and stopped when the next step wasn't worth it. [Build log](https://www.linkedin.com/posts/robin-puerta_activity-7431680499158401026) | **Live in 5 days**<br>Time to WOW 3.5 → 2 min |
 | **[OnlyFounders.AI](https://github.com/robspuerta/Project6_CoFounder.AI/blob/main/README.md)** · solo side project<br><img src="https://raw.githubusercontent.com/robspuerta/robspuerta/main/6%20CoFounderAI.png" width="220" alt="OnlyFounders.AI, an AI tool that validates business ideas and returns a pitch deck"> | Validating a business idea takes weeks and several experts. Found the niche through market analysis, skipped the UI to test the value proposition with a quick POC, and turned feedback from [20]<!-- TODO: verify --> early users into a roadmap. | **< 2 min, < $1 per analysis**<br>14 business concepts per deck |
 | **[AI Content Workforce](https://www.linkedin.com/feed/update/urn:li:activity:7287439549830483970/)** · solo side project<br><img src="https://raw.githubusercontent.com/robspuerta/robspuerta/main/8%20AI%20Agent%20workforce.png" width="220" alt="AI agent workforce that plans, writes and edits content"> | Creating content consistently took hours per piece. Designed a team of [5]<!-- TODO: verify --> AI agents, each with one job (research, writing, editing, publishing), orchestrated as one workflow. | **[4 h → 30 min]<!-- TODO: verify --> per post**<br>[3x]<!-- TODO: verify --> publishing frequency |
-
-
-
-
  
 <h2 align="center">My publications 💻</h2>
 <br />
@@ -77,5 +69,3 @@ Each project shows the problem, my decision, and the outcome.
   
   
 </p>
-
-<!-- Referencia: https://github.com/YuriDevAT/YuriDevAT/blob/main/README.md -->
