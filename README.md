@@ -13,7 +13,7 @@ My product sense comes from users first: I find the real problem, cut to the sma
 `Product Sense` · `Product Strategy` · `0→1` · `Discovery` · `AI Prototyping` · `Vibe Coding` · `Experimentation` · `Agile`
  
 <h2 align="center">My biggest impacts - Enterprise level Products 💻</h2>
-Product sense at his core expression. Delivering value from concept to MVP launch to fast iteration. 
+Product sense at his core expression. Aligning Business objectives, Users' needs and Technical feasibility to deliver value from concept to MVP launch to fast iteration. 
 <br />  
 <br />  
 
