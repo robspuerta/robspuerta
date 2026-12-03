@@ -26,7 +26,7 @@ Product sense at his core expression. Aligning Business objectives, Users' needs
 |  | **[Self-service requests](#)** @Banco Supervielle <br><br> Incomplete requests forced costly call-backs. Prioritized contact reasons by volume and impact, and moved the top ones to an online banking form with exactly the inputs the back office needed. | **10-day legal SLA met. 150k+ saved anually** |
 
 <h2 align="center">My favorite side projects 💻</h2>
-Each project shows the problem, my decision, and the outcome.
+Learning is a journey. Let's make it fun.
 <br />  
 <br />  
 
