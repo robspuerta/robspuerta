@@ -6,7 +6,7 @@
 ### Hi👋, I'm Robin Puerta
 **Product Manager who takes products from 0→1 at enterprise scale, and builds with AI to get there faster.**
  
-10+ years owning products end-to-end for US-based companies, leading cross-functional teams including Data, Research, UX, Engineering, and QA. I designed a live-class format that let each teacher support 4x more students (~$2M saved over 2 years), and launched a school-discovery platform from concept to MVP in 7 weeks. Background in Computer Science and Industrial Engineering.
+10+ years owning products end-to-end for US-based companies, leading cross-functional teams including Research, UX, Engineering, Data, and QA. I designed a live-class format that let each teacher support 4x more students (~$2M saved over 2 years), and launched a school-discovery platform from concept to MVP in 7 weeks. Background in Computer Science and Industrial Engineering.
  
 My product sense comes from users first: I find the real problem, cut to the smallest bet, and prototype with AI before engineering builds, because working screens get feedback faster than long PRDs.
  
