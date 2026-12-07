@@ -6,9 +6,9 @@
 ### Hi👋, I'm Robin Puerta
 **Product Manager who takes products from 0→1 at enterprise scale, and builds with AI to get there faster.**
  
-10+ years owning products end-to-end for US-based companies, leading cross-functional teams including Research, UX, Engineering, Data, and QA. I designed a live-class format that let each teacher support 4x more students (~$2M saved over 2 years), and launched a school-discovery platform from concept to MVP in 7 weeks. Background in Computer Science and Industrial Engineering.
- 
-My product sense comes from users first: I find the real problem, cut to the smallest bet, and prototype with AI before engineering builds, because working screens get feedback faster than long PRDs.
+Bilingual Tech Product Manager with dual engineering background in Computer Science and Industrial Engineering, and 10+ years working with B2B, B2B2C US-based companies. Strong product sense to identify what matters, take end-to-end ownership, and turn strategy and customer insights into shipped scalable products through fast iterations, while leading cross-functional teams including Data, Research, UX, Engineering, and QA. 
+
+I designed a live-class format that let each teacher support 4x more students (~$2M saved over 2 years), launched a school-discovery platform from concept to MVP in 7 weeks, and, by creating a self-service system, generated $ 150k in YoY savings.
  
 `Product Sense` · `Product Strategy` · `0→1` · `Discovery` · `AI Prototyping` · `Vibe Coding` · `Experimentation` · `Agile`
  
@@ -21,7 +21,7 @@ Product sense at his core expression. Aligning Business objectives, Users' needs
 |---|---|---|
 | <img src="https://raw.githubusercontent.com/robspuerta/robspuerta/main/assets/live-classes.png" width="220" alt="Scalable live-class format for an online kids' English platform"> | **[Scalable live classes](https://github.com/robspuerta/Project8_ScalableLiveClasses)** @OpenEnglish <br><br> Teacher cost grew with every new student. Researched ideas within and in similar industries to design a class format for up to 30 students, validated it with real students, and took it from POC to MVP with C-level approval. | **4x students per teacher**<br>~$2M saved over 2 years |
 | <img src="https://raw.githubusercontent.com/robspuerta/robspuerta/main/assets/school-choice.png" width="220" alt="School Choice, a school-discovery platform for parents in Arizona"> | **[School Choice](https://github.com/robspuerta/Project9_SchoolChoice)** @Stride <br><br> Parents struggled to find the right school. Cut the MVP to one state (Arizona, 350 schools) and prototyped screens in Replit to get feedback before development. | **0→1 in 7 weeks**<br>Public-facing launch |
-|  | **[Self-service requests](https://github.com/robspuerta/Project11_SelfServiceRequests)** @Banco Supervielle <br><br> Incomplete requests forced costly call-backs. Prioritized contact reasons by volume and impact, and moved the top ones to an online banking form with exactly the inputs the back office needed. | **10-day legal SLA met. 150K saved annually** |
+|  | **[Self-service requests](https://github.com/robspuerta/Project11_SelfServiceRequests)** @Banco Supervielle <br><br> Level 1 support was expensive at scale, and clients didn't want to call. I ranked contact reasons by volume and impact, then moved the top ones into a new online banking channel connected to the CRM, where clients create complete requests and track their status. | **10-day legal SLA met. 150K saved annually** |
 | <img src="https://raw.githubusercontent.com/robspuerta/robspuerta/main/assets/lcc.png" width="220" alt="Learning Coach Community, a social platform for parents"> | **[Learning Coach Community](https://github.com/robspuerta/Project10_LearningCoachCommunity)** @Stride <br><br> Remote-school parents felt isolated. Turned their feedback into interest-based connections, stability fixes and UX improvements, and took technical ownership after the vendor handover. | **Adoption 11% → 20%**<br>+19K 
 |  | **[Customer research](#)** @OpenEnglish <br><br> Prioritized the pain points of underserved customers, using input from Sales, Marketing, Back Office and Customer Service. | **NPS +7%** |
 
