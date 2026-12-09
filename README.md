@@ -4,7 +4,7 @@
   </a>
 -->  
 ### Hi👋, I'm Robin Puerta
-**Product Manager who takes products from 0→1 at enterprise scale, and builds with AI to get there faster.**
+**Product Manager who takes products from 0→1 at enterprise scale, AI prototyping to get accurate feedback, validate direction and faster iteration.**
  
 Bilingual Tech Product Manager with dual engineering background in Computer Science and Industrial Engineering, and 10+ years working with B2B, B2B2C US-based companies. Strong product sense to identify what matters, take end-to-end ownership, and turn strategy and customer insights into shipped scalable products through fast iterations, while leading cross-functional teams including Data, Research, UX, Engineering, and QA. 
 
